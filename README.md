@@ -1,6 +1,4 @@
-# Mills McIlroy — Personal Site
-
-A single full-screen page running Conway's Game of Life on a canvas. Cells are coloured by age and position, dying cells leave a fading trail, and moving the pointer paints new cells.
+A single full-screen page running Conway's Game of Life on a canvas. Cells are colored by age and position, dying cells leave a fading trail, and moving the pointer paints new cells.
 
 ## Stack
 
