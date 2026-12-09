@@ -1,6 +1,6 @@
 # Mills McIlroy — Personal Site
 
-A concise personal site focused on software engineering capabilities, technical interests, and contact information. It intentionally avoids résumé-style employment history, employer names, role timelines, and downloadable CV content.
+A single full-screen page running Conway's Game of Life on a canvas. Cells are coloured by age and position, dying cells leave a fading trail, and moving the pointer paints new cells.
 
 ## Stack
 
